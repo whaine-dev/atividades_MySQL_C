@@ -1,5 +1,5 @@
 /*
-    Não sei se o sr já corrigiu ainda, mas eu tive que dar um pequeno ajuste se não ia funcionar.
+    Não sei se o sr já corrigiu ainda, mas eu tive que dar um pequeno ajuste se não, não ia funcionar.
 
     Quando a gnt coloca a função comentar assim "-- questão 01" com espaço ele pega normalmente,
     mas quando coloca assim "--QUESTÃO 01" sem espaço ele não pega, então tive que colocar o espaço.
