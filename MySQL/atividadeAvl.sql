@@ -4,10 +4,11 @@
     Quando a gnt coloca a função comentar assim "-- questão 01" com espaço ele pega normalmente,
     mas quando coloca assim "--QUESTÃO 01" sem espaço ele não pega, então tive que colocar o espaço.
 
-    Por que isso? eu tinha feito a questão primeiro qe coloquei o comentario sem espaço,
+    Por que isso? eu tinha feito a questão primeiro e coloquei o comentario sem espaço,
     quando o for executar não vai pegar e vai dar erro, então tive que corrigi.
 
-    OBS: Eu fiz todo o código no VsCode com a Extensão MySQL, então não sei se isso pode 
+    OBS: Eu fiz todo o código no VsCode com a Extensão MySQL, então não sei se isso pode
+    ter afetado
 */
 
 
